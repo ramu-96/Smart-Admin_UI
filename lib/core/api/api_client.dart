@@ -3,7 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class ApiClient {
   final Dio _dio;
-  static const String _baseUrl = 'https://smart-admin-api-mqt2.onrender.com/api/v1'; // Production Render URL
+  static const String _baseUrl = 'https://smart-admin-api-mqt2.onrender.com/api'; // Production Render URL
 
   ApiClient()
       : _dio = Dio(BaseOptions(
