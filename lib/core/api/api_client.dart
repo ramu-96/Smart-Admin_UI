@@ -3,7 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class ApiClient {
   final Dio _dio;
-  static const String _baseUrl = 'http://192.168.1.185:5000/api/v1'; // Local IP for physical device connection. For Emulator use 'http://10.0.2.2:5000/api/v1'
+  static const String _baseUrl = 'https://smart-admin-api-mqt2.onrender.com/api/v1'; // Production Render URL
 
   ApiClient()
       : _dio = Dio(BaseOptions(
